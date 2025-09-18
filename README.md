@@ -1,4 +1,3 @@
-# Manuale Utente
 ## Progetto G45 – Programmazione di Sistema (A.A. 2024/2025)
 
 ---

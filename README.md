@@ -1,6 +1,8 @@
 ## Progetto G45 – Programmazione di Sistema (A.A. 2024/2025)
 
----
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 ## 1. Introduzione
 Il progetto **Ruggine** del Gruppo **G45** è un’applicazione web sviluppata in **Rust** per la gestione di utenti, gruppi e messaggi, con supporto ad autenticazione e logging.  
@@ -54,7 +56,7 @@ L'applicazione è di tipo client/server e serve a gestire una chat di messaggi t
 ### 3.1 Backend (Rust)
 1. Clonare il repository o estrarre l’archivio:
    ```bash
-   git clone https://github.com/PdS2425-C2/G45.git
+   git clone https://github.com/loris-catalano/ruggine.git
    cd G45
 
 2. Compilare il Progetto
